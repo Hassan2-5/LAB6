@@ -1,0 +1,5 @@
+public enum PlotShape{
+	RECTANGULAR,TRIANGLE,TRAPEZOID,L_SHAPE
+
+
+}
